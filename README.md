@@ -21,13 +21,13 @@
 <h2 align="left">Tech Stack & Skills</h2>
 
 <p>
-  <img src="https://shieldcn.dev/badge/React.svg?font=space-grotesk&logo=react" alt="React" />
-  <img src="https://shieldcn.dev/badge/Next.js.svg?font=space-grotesk&logo=nextdotjs" alt="Next.js" />
-  <img src="https://shieldcn.dev/badge/TypeScript.svg?font=space-grotesk&logo=typescript" alt="TypeScript" />
-  <img src="https://shieldcn.dev/badge/JavaScript.svg?font=space-grotesk&logo=javascript" alt="JavaScript" />
-  <img src="https://shieldcn.dev/badge/Node.js.svg?font=space-grotesk&logo=nodedotjs" alt="Node.js" />
-  <img src="https://shieldcn.dev/badge/NestJS.svg?font=space-grotesk&logo=nestjs" alt="NestJS" />
-  <img src="https://shieldcn.dev/badge/React%20Native.svg?font=space-grotesk&logo=react" alt="React Native" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=white" alt="React Native" />
 </p>
 
 ###
