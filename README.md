@@ -20,6 +20,14 @@
 
 <h2 align="left">Tech Stack & Skills</h2>
 
+<p>
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40" alt="GitHub">
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40" alt="GitHub">
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40" alt="GitHub">
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40" alt="GitHub">
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="40" alt="GitHub">
+</p>
+
 ![badge](https://shieldcn.dev/badge/React.svg?font=space-grotesk&logo=react) ![badge](https://shieldcn.dev/badge/Next.js.svg?font=space-grotesk&logo=nextdotjs) ![badge](https://shieldcn.dev/badge/TypeScript.svg?font=space-grotesk&logo=typescript) ![badge](https://shieldcn.dev/badge/JavaScript.svg?font=space-grotesk&logo=javascript) ![badge](https://shieldcn.dev/badge/Node.js.svg?font=space-grotesk&logo=nodedotjs) ![badge](https://shieldcn.dev/badge/NestJS.svg?font=space-grotesk&logo=nestjs) ![badge](https://shieldcn.dev/badge/React%20Native.svg?font=space-grotesk&logo=react)
 
 ###
