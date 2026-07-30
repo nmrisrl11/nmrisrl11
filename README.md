@@ -20,15 +20,7 @@
 
 <h2 align="left">Tech Stack & Skills</h2>
 
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=white" alt="React Native" />
-</p>
+![badge](https://shieldcn.dev/badge/React.svg?font=space-grotesk&logo=react) ![badge](https://shieldcn.dev/badge/Next.js.svg?font=space-grotesk&logo=nextdotjs) ![badge](https://shieldcn.dev/badge/TypeScript.svg?font=space-grotesk&logo=typescript) ![badge](https://shieldcn.dev/badge/JavaScript.svg?font=space-grotesk&logo=javascript) ![badge](https://shieldcn.dev/badge/Node.js.svg?font=space-grotesk&logo=nodedotjs) ![badge](https://shieldcn.dev/badge/NestJS.svg?font=space-grotesk&logo=nestjs) ![badge](https://shieldcn.dev/badge/React%20Native.svg?font=space-grotesk&logo=react)
 
 ###
 ![badge](https://shieldcn.dev/badge/Tailwind%20CSS.svg?font=space-grotesk&logo=tailwindcss)
